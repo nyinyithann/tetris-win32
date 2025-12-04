@@ -1,0 +1,23 @@
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Visual Studio / MSVC
+*.suo
+*.user
+*.sln.docstates
+*.sdf
+*.opensdf
+*.vc.db
+*.vc.opendb
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# Temporary files
+*.log
+*.tmp
